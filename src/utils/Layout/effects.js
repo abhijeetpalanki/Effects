@@ -63,7 +63,7 @@ const items = [
   {
     serialNo: 2,
     title: "Happy New Year",
-    description: "Animation gradually changes from 2021 to 2022 on hover",
+    description: "Animation gradually changes from 2026 to 2027 on hover",
     filterItem: "buttons",
     component: <YearChanger />,
   },

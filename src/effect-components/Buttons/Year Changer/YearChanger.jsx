@@ -23,10 +23,10 @@ const YearChanger = () => {
                 <span className="span-3">5</span>
             </div>
             <div className="text div-3">
-                <span className="span-0">1</span>
-                <span className="span-1">2</span>
-                <span className="span-2">3</span>
-                <span className="span-3">4</span>
+                <span className="span-0">6</span>
+                <span className="span-1">7</span>
+                <span className="span-2">8</span>
+                <span className="span-3">9</span>
             </div>
         </div>
     )
